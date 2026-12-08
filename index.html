@@ -4,25 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luan Express LLC</title>
-<meta name="claude:search" content="Website for a hotshot trucking company: a full-screen hero with a truck video on the highway, services, equipment, coverage area and a quote request form. Dark asphalt and red trucking look, like a freight carrier or logistics landing page.">
-<meta name="description" content="Luan Express LLC — hotshot trucking and expedited freight from Plainfield, Illinois to the lower 48 states. Request a quote today.">
+<meta name="claude:search" content="Website for a small, owner-run hotshot trucking company: full-screen video of a loaded truck on the highway, a warm note from the founders, services, equipment, what customers can expect, coverage map, FAQ and a quote form. Warm asphalt-and-red trucking look, like a family freight carrier's landing page.">
+<meta name="description" content="Luan Express LLC — owner-run hotshot and expedited freight from Plainfield, Illinois to the lower 48. Real people, direct communication, freight handled with care.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: confident, plain-spoken carrier. IDEA: a road sign / bill of lading on the open highway.
-   PICTURE: full-screen truck video on the interstate. COLOUR: asphalt, white, truck red.
-   TYPE: Barlow Condensed (sign lettering) + Barlow. LAYOUT: hero, services, equipment, coverage, quote, footer. */
-:root{color-scheme:light dark;--bg:light-dark(#f5f4f1,#0f1113);--card:light-dark(#fff,#181b1f);--ink:light-dark(#15171a,#eceae6);--mute:light-dark(#5b5f66,#a3a7ad);--line:light-dark(#dedbd5,#2a2e34);--red:#d7261e;--asph:#121417}
+/* VOICE: warm, plain-spoken, owner-run carrier talking like a neighbour. IDEA: the open road + the people behind each load.
+   PICTURE: real video of a loaded truck on a country highway, then real people at work. COLOUR: warm paper, asphalt, truck red.
+   TYPE: Barlow Condensed (road-sign lettering) + Barlow, one handwritten signature. LAYOUT: hero, people, services, process, promise, map, FAQ, quote. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f3ec,#121314);--card:light-dark(#fffdf9,#1b1c1e);--ink:light-dark(#1b1a18,#ece8e1);--mute:light-dark(#615b52,#a7a29a);--line:light-dark(#e4dccf,#2c2d30);--red:#c9251d;--asph:#141516;--sand:light-dark(#efe6d6,#1f1d1a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Barlow,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.5vw,50px)}h3{font-size:24px;font-weight:600}
-a{color:inherit}
-.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:4px;font:600 17px Barlow,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:#b81e17}.btn.ghost{border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--asph)}
+a{color:inherit}p{margin:0 0 14px}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(18px,1.7vw,20px);color:var(--mute);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:6px;font:600 17px Barlow,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:#a91d16}.btn.ghost{border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--asph)}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -31,21 +32,20 @@ a{color:inherit}
 
 <style>
 .nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);color:#fff;transition:background .3s}
-.nav.solid{background:rgba(18,20,23,.94);backdrop-filter:blur(8px)}
+.nav.solid{background:rgba(20,21,22,.94);backdrop-filter:blur(8px)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 26px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px}
-.logo b{color:var(--red)}
+.logo b{color:#ff4a3f}
 .links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}.links a{text-decoration:none;font-weight:500;padding:10px 0}.links a:hover{color:#ff8a83}
 .nav .btn{min-height:42px;padding:0 18px}
-.nav .btn{white-space:nowrap}
-@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:900px){.links{display:none}.nav .btn{margin-left:auto}}
 @media(max-width:520px){.logo{font-size:21px;gap:7px}.logo svg{width:30px}.nav{gap:10px}.nav .btn{padding:0 14px;font-size:15px}}
 </style>
 <nav class="nav" id="nav">
   <a class="logo" href="#top" aria-label="Luan Express home">
-    <svg width="38" height="26" viewBox="0 0 38 26" aria-hidden="true"><rect x="1" y="4" width="20" height="14" rx="1.5" fill="#d7261e"/><path d="M21 8h8l6 6v4H21z" fill="#fff"/><path d="M24 10h4l3.5 4H24z" fill="#121417"/><circle cx="8" cy="20" r="3.5" fill="#fff" stroke="#121417" stroke-width="2"/><circle cx="28" cy="20" r="3.5" fill="#fff" stroke="#121417" stroke-width="2"/></svg>
+    <svg width="38" height="26" viewBox="0 0 38 26" aria-hidden="true"><rect x="1" y="4" width="20" height="14" rx="1.5" fill="#c9251d"/><path d="M21 8h8l6 6v4H21z" fill="#fff"/><path d="M24 10h4l3.5 4H24z" fill="#141516"/><circle cx="8" cy="20" r="3.5" fill="#fff" stroke="#141516" stroke-width="2"/><circle cx="28" cy="20" r="3.5" fill="#fff" stroke="#141516" stroke-width="2"/></svg>
     LUAN <b>EXPRESS</b>
   </a>
-  <div class="links"><a href="#services">Services</a><a href="#equipment">Equipment</a><a href="#coverage">Coverage</a><a href="#about">About</a></div>
+  <div class="links"><a href="#about">About us</a><a href="#services">Services</a><a href="#promise">Our promise</a><a href="#coverage">Coverage</a><a href="#faq">FAQ</a></div>
   <a class="btn red" href="#quote">Get a quote</a>
 </nav>
 
@@ -53,14 +53,15 @@ a{color:inherit}
 .hero{position:relative;min-height:100svh;display:grid;align-items:end;color:#fff;background:var(--asph);overflow:hidden}
 .hero video,.hero .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .scene{z-index:0}.hero video{z-index:1}
-.hero::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.25) 40%,rgba(10,11,13,.88) 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(12,12,12,.55) 0%,rgba(12,12,12,.15) 38%,rgba(12,12,12,.85) 100%),linear-gradient(90deg,rgba(12,12,12,.55),rgba(12,12,12,0) 65%)}
 .hero .wrap{position:relative;z-index:3;width:100%;padding:140px max(5vw,16px) clamp(56px,9vh,110px)}
-.hero h1{font-size:clamp(46px,7vw,96px);max-width:13ch;text-transform:uppercase}
-.hero h1 span{color:var(--red)}
-.hero p{font-size:clamp(18px,2vw,21px);max-width:56ch;margin:20px 0 30px;color:#e6e6e6}
+.hero .kick{display:inline-block;font:600 18px Barlow,sans-serif;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:99px;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,7vw,96px);max-width:14ch}
+.hero h1 span{color:#ff4a3f}
+.hero p{font-size:clamp(18px,2vw,21px);max-width:54ch;margin:20px 0 30px;color:#ece9e4}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.strip{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25);font:600 19px "Barlow Condensed",sans-serif;letter-spacing:.4px;text-transform:uppercase}
-.strip span::before{content:"";display:inline-block;width:9px;height:9px;background:var(--red);margin-right:10px;transform:translateY(-2px) rotate(45deg)}
+.strip{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25);font:600 19px "Barlow Condensed",sans-serif;letter-spacing:.4px}
+.strip span::before{content:"";display:inline-block;width:9px;height:9px;background:#ff4a3f;margin-right:10px;transform:translateY(-2px) rotate(45deg)}
 .lines{animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-80}}
 </style>
 <header class="hero" id="top">
@@ -74,136 +75,168 @@ a{color:inherit}
     <path class="lines" d="M800 545 L800 900" stroke="#f2c14e" stroke-width="10" stroke-dasharray="40 40"/>
     <g transform="translate(470 600)">
       <ellipse cx="300" cy="196" rx="330" ry="16" fill="#000" opacity=".45"/>
-      <!-- gooseneck flatbed trailer with load -->
       <rect x="0" y="150" width="370" height="16" fill="#2b2b2b"/>
       <path d="M370 150 h40 v-40 h70 v22 h-50 v34 h-60z" fill="#2b2b2b"/>
       <rect x="20" y="96" width="120" height="54" fill="#8a6a45"/><rect x="150" y="80" width="150" height="70" fill="#4d5560"/>
       <g stroke="#f2c14e" stroke-width="3"><path d="M60 96v54M100 96v54M200 80v70M260 80v70"/></g>
       <g fill="#111"><circle cx="230" cy="176" r="20"/><circle cx="280" cy="176" r="20"/></g>
-      <g fill="#888"><circle cx="230" cy="176" r="7"/><circle cx="280" cy="176" r="7"/></g>
-      <!-- heavy-duty pickup -->
-      <path d="M440 110 h95 v20 h-95z" fill="#d7261e"/>
-      <path d="M535 70 h70 l30 44 h28 q12 0 12 14 v30 h-140z" fill="#d7261e"/>
+      <path d="M440 110 h95 v20 h-95z" fill="#c9251d"/>
+      <path d="M535 70 h70 l30 44 h28 q12 0 12 14 v30 h-140z" fill="#c9251d"/>
       <path d="M548 80 h52 l24 34 h-76z" fill="#1d2b36"/>
-      <rect x="440" y="128" width="245" height="32" rx="4" fill="#d7261e"/>
-      <rect x="440" y="158" width="250" height="8" fill="#2a2a2a"/>
+      <rect x="440" y="128" width="245" height="32" rx="4" fill="#c9251d"/>
       <g fill="#111"><circle cx="480" cy="170" r="22"/><circle cx="635" cy="170" r="22"/></g>
-      <g fill="#888"><circle cx="480" cy="170" r="8"/><circle cx="635" cy="170" r="8"/></g>
-      <rect x="676" y="134" width="12" height="9" fill="#ffe39a"/>
     </g>
   </svg>
-  <video autoplay muted loop playsinline preload="auto" aria-hidden="true" onerror="this.remove()">
+  <video class="bgv" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="https://assets.mixkit.co/videos/28787/28787-720.mp4" type="video/mp4">
     <source src="https://assets.mixkit.co/active_storage/video_items/100220/1721860142/100220-video-720.mp4" type="video/mp4">
-    <source src="https://assets.mixkit.co/videos/52011/52011-720.mp4" type="video/mp4">
   </video>
   <div class="wrap">
-    <h1>Your freight, <span>on time.</span> Every mile.</h1>
-    <p>Luan Express LLC is a hotshot and expedited freight carrier based in Plainfield, Illinois. We move time-sensitive loads, equipment and materials across the lower 48 with direct, dedicated service.</p>
-    <div class="cta"><a class="btn red" href="#quote">Request a quote</a><a class="btn ghost" href="#services">Our services</a></div>
-    <div class="strip"><span>Hotshot</span><span>Expedited</span><span>Flatbed &amp; gooseneck</span><span>Lower 48 states</span></div>
+    <span class="kick">Owner-run · Plainfield, Illinois</span>
+    <h1>We haul your freight like it's <span>our own.</span></h1>
+    <p>Luan Express is a small hotshot and expedited carrier. When you call, you talk to the people who load, strap and drive your freight — and we stay in touch until it's delivered.</p>
+    <div class="cta"><a class="btn red" href="#quote">Request a quote</a><a class="btn ghost" href="#about">Meet us</a></div>
+    <div class="strip"><span>Hotshot &amp; expedited</span><span>Flatbed &amp; gooseneck</span><span>Direct line to your driver</span><span>Lower 48 states</span></div>
   </div>
 </header>
 
 <style>
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 60px;align-items:end;margin-bottom:44px}
+#about{background:var(--bg)}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.clips{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px}
+.clip{position:relative;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,#3a3330,#7a4a33);aspect-ratio:4/5;box-shadow:0 18px 40px -20px rgba(0,0,0,.5)}
+.clip:nth-child(2){aspect-ratio:4/5;margin-top:48px}
+.clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clip span{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.6);color:#fff;font-size:14px;padding:4px 10px;border-radius:99px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(22px,3vw,34px);margin-top:26px;position:relative}
+.note::before{content:"“";position:absolute;top:-28px;left:20px;font:800 80px/1 "Barlow Condensed",sans-serif;color:var(--red)}
+.sig{font:600 34px/1 Caveat,cursive;color:var(--red);margin-top:6px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.clip:nth-child(2){margin-top:28px}}
+</style>
+<section class="band" id="about"><div class="wrap ab">
+  <div>
+    <h2 style="margin-bottom:18px">Real people behind every load</h2>
+    <p class="lead">We started Luan Express in 2026 with a simple idea: shippers deserve a carrier that picks up the phone, tells the truth about timing, and treats every load with care.</p>
+    <div class="note">
+      <p>We're not a call center and we're not a broker passing your load down the line. We run our own trucks. If you need something moved, you'll know who is hauling it, where it is, and when it will get there. If something comes up on the road, you'll hear it from us first.</p>
+      <p style="margin:0">Thank you for trusting us with your freight.</p>
+      <div class="sig">The Luan Express team</div>
+    </div>
+  </div>
+  <div class="clips">
+    <div class="clip"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="https://assets.mixkit.co/videos/13066/13066-720.mp4" type="video/mp4"></video><span>Loading with care</span></div>
+    <div class="clip"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="https://assets.mixkit.co/videos/23549/23549-720.mp4" type="video/mp4"></video><span>Proud of the work</span></div>
+  </div>
+</div></section>
+
+<style>
+#services{background:var(--sand)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:44px}
 .head p{color:var(--mute);margin:0;max-width:56ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px}
 .svc svg{width:46px;height:46px;margin-bottom:16px}
 .svc p{color:var(--mute);margin:10px 0 0}
 @media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="services"><div class="wrap">
-  <div class="head"><h2>Built for loads that can't wait</h2><p>One truck, one load, straight to the destination. No terminals, no cross-docking, no waiting for a full trailer — just a direct run with a driver who stays in touch from pickup to delivery.</p></div>
+  <div class="head"><h2>What we haul</h2><p>One truck, one load, straight to the destination. No terminals and no waiting for a full trailer — a direct run, planned around your deadline.</p></div>
   <div class="grid">
-    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#d7261e" stroke-width="3"><path d="M4 30h26V14H4zM30 20h8l6 6v4H30"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="34" r="4"/></svg><h3>Hotshot trucking</h3><p>Fast, dedicated pickup-and-trailer runs for urgent and partial loads, scheduled around your deadline.</p></div>
-    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#d7261e" stroke-width="3"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 6"/></svg><h3>Expedited freight</h3><p>Same-day and next-day moves when a production line, job site or customer is waiting on parts.</p></div>
-    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#d7261e" stroke-width="3"><path d="M6 36h36M10 36V22l10-8 10 8v14M30 26h10v10"/></svg><h3>Construction materials</h3><p>Lumber, steel, pipe, pallets and building supplies delivered straight to the site.</p></div>
-    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#d7261e" stroke-width="3"><path d="M8 32h22l4-10h-8l-4-8H12zM30 32h10"/><circle cx="14" cy="36" r="3"/><circle cx="34" cy="36" r="3"/></svg><h3>Equipment hauling</h3><p>Small machinery, farm and industrial equipment, generators and vehicles, secured and tarped.</p></div>
+    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#c9251d" stroke-width="3"><path d="M4 30h26V14H4zM30 20h8l6 6v4H30"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="34" r="4"/></svg><h3>Hotshot loads</h3><p>Partial and urgent loads that are too big for a van and too small for a full semi.</p></div>
+    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#c9251d" stroke-width="3"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 6"/></svg><h3>Expedited freight</h3><p>When a job site, a production line or a customer is waiting on parts, we move fast.</p></div>
+    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#c9251d" stroke-width="3"><path d="M6 36h36M10 36V22l10-8 10 8v14M30 26h10v10"/></svg><h3>Building materials</h3><p>Lumber, steel, pipe and pallets delivered straight to the site, ready to unload.</p></div>
+    <div class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#c9251d" stroke-width="3"><path d="M8 32h22l4-10h-8l-4-8H12zM30 32h10"/><circle cx="14" cy="36" r="3"/><circle cx="34" cy="36" r="3"/></svg><h3>Equipment &amp; machinery</h3><p>Small machinery, farm and industrial equipment and generators, secured and tarped.</p></div>
   </div>
 </div></section>
 
 <style>
-#equipment{background:var(--asph);color:#fff}
-#equipment .head p{color:#b9bcc1}
-.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2px;background:#2a2e34;border:2px solid #2a2e34;border-radius:6px;overflow:hidden}
-.eq div{background:#181b1f;padding:28px}
-.eq dt{font:800 30px/1 "Barlow Condensed",sans-serif;color:var(--red)}
-.eq dd{margin:8px 0 0;color:#cfd2d6}
+#promise{background:var(--asph);color:#fff}
+#promise .head p{color:#bdb8b0}
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:2px;background:#2c2d30;border:2px solid #2c2d30;border-radius:10px;overflow:hidden}
+.pr div{background:#1b1c1e;padding:30px}
+.pr b{display:block;font:800 28px/1.05 "Barlow Condensed",sans-serif;color:#ff4a3f;margin-bottom:8px}
+.pr p{margin:0;color:#d4d0c9}
 </style>
-<section class="band" id="equipment"><div class="wrap">
-  <div class="head"><h2>The right rig for the job</h2><p>Heavy-duty pickups paired with flatbed and gooseneck trailers, ready for partial loads that are too big for a van and too small for a full semi.</p></div>
-  <dl class="eq">
-    <div><dt>Gooseneck flatbed</dt><dd>Long, low deck for equipment, pipe, steel and building materials.</dd></div>
-    <div><dt>Bumper-pull flatbed</dt><dd>Quick, flexible runs for pallets, parts and smaller freight.</dd></div>
-    <div><dt>Straps, chains &amp; tarps</dt><dd>Every load secured to DOT standards and covered when the weather calls for it.</dd></div>
-  </dl>
+<section class="band" id="promise"><div class="wrap">
+  <div class="head"><h2>What you can expect from us</h2><p>Trucking runs on trust. These are the things we hold ourselves to on every single load.</p></div>
+  <div class="pr">
+    <div><b>We answer.</b><p>Call or email and you reach the people running the truck — not a voicemail maze.</p></div>
+    <div><b>Honest timing.</b><p>We give you a pickup and delivery window we can actually keep, and tell you right away if it changes.</p></div>
+    <div><b>Secured right.</b><p>Straps, chains and tarps on every load, checked before we roll and again on the road.</p></div>
+    <div><b>Clear pricing.</b><p>One all-in quote for a direct run. You know the price before we hook up.</p></div>
+  </div>
 </div></section>
 
 <style>
-.cov{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
-.cov ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
-.cov li{display:flex;gap:14px;align-items:flex-start}
-.cov li b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font:800 18px "Barlow Condensed",sans-serif}
-.map{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;font:800 22px "Barlow Condensed",sans-serif;margin-bottom:14px}
+.step p{color:var(--mute);margin:8px 0 0}
+</style>
+<section class="band"><div class="wrap">
+  <div class="head"><h2>How a load moves with us</h2><p>From your first message to the signature at delivery, here's what happens.</p></div>
+  <div class="steps">
+    <div class="step"><h3>You tell us about it</h3><p>Pickup, delivery, size, weight and deadline. A photo of the load helps.</p></div>
+    <div class="step"><h3>We send a quote</h3><p>A clear price and a realistic pickup time, usually the same day you ask.</p></div>
+    <div class="step"><h3>We load and secure</h3><p>Your freight is strapped, chained or tarped as it needs, and we confirm when we roll.</p></div>
+    <div class="step"><h3>Updates until delivery</h3><p>We keep you posted on the road and let you know the moment it's signed for.</p></div>
+  </div>
+</div></section>
+
+<style>
+#coverage{background:var(--sand)}
+.cov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.map{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
 .map svg{width:100%;height:auto;display:block}
 .pulse{animation:pulse 2s ease-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pulse{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(3.5)}}
 @media(max-width:800px){.cov{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="coverage"><div class="wrap cov">
   <div>
-    <h2>From the Chicago area to the lower 48</h2>
-    <p style="color:var(--mute)">Our base in Plainfield, Illinois sits right by I-55 and I-80, two of the country's main freight corridors. That puts the Midwest within a day's drive and the rest of the lower 48 within reach.</p>
-    <ul>
-      <li><b>1</b><div><strong>Tell us about the load.</strong> Pickup, delivery, dimensions, weight and deadline.</div></li>
-      <li><b>2</b><div><strong>Get a clear quote.</strong> One all-in price for a direct, dedicated run.</div></li>
-      <li><b>3</b><div><strong>We pick up and deliver.</strong> With updates on the road until the load is signed for.</div></li>
-    </ul>
+    <h2 style="margin-bottom:16px">Home in Illinois, on the road nationwide</h2>
+    <p class="lead">Our base in Plainfield sits right by I-55 and I-80, two of the busiest freight corridors in the country. The Midwest is within a day's drive, and we run to the rest of the lower 48 whenever you need us.</p>
   </div>
   <div class="map" role="img" aria-label="Map of routes from Plainfield, Illinois across the United States">
     <svg viewBox="0 0 600 360">
-      <path d="M40 90 L150 60 L300 55 L420 60 L500 50 L560 80 L555 140 L520 200 L540 280 L500 300 L430 270 L380 300 L330 330 L280 290 L200 300 L130 260 L70 230 L35 160Z" fill="light-dark(#ece9e3,#22262b)" stroke="light-dark(#c9c5bd,#3a3f46)" stroke-width="2"/>
-      <g stroke="#d7261e" stroke-width="2.5" fill="none" stroke-dasharray="6 6" opacity=".85">
+      <path d="M40 90 L150 60 L300 55 L420 60 L500 50 L560 80 L555 140 L520 200 L540 280 L500 300 L430 270 L380 300 L330 330 L280 290 L200 300 L130 260 L70 230 L35 160Z" fill="light-dark(#efe6d6,#25262a)" stroke="light-dark(#cfc4b2,#3a3c42)" stroke-width="2"/>
+      <g stroke="#c9251d" stroke-width="2.5" fill="none" stroke-dasharray="6 6" opacity=".85">
         <path d="M410 125 Q260 70 80 120"/><path d="M410 125 Q300 220 150 250"/><path d="M410 125 Q470 220 430 280"/><path d="M410 125 Q480 90 535 95"/><path d="M410 125 Q470 160 520 210"/><path d="M410 125 Q330 150 280 290"/>
       </g>
-      <g fill="#d7261e"><circle cx="80" cy="120" r="5"/><circle cx="150" cy="250" r="5"/><circle cx="430" cy="280" r="5"/><circle cx="535" cy="95" r="5"/><circle cx="520" cy="210" r="5"/><circle cx="280" cy="290" r="5"/></g>
-      <circle class="pulse" cx="410" cy="125" r="8" fill="#d7261e"/><circle cx="410" cy="125" r="8" fill="#d7261e" stroke="#fff" stroke-width="3"/>
+      <g fill="#c9251d"><circle cx="80" cy="120" r="5"/><circle cx="150" cy="250" r="5"/><circle cx="430" cy="280" r="5"/><circle cx="535" cy="95" r="5"/><circle cx="520" cy="210" r="5"/><circle cx="280" cy="290" r="5"/></g>
+      <circle class="pulse" cx="410" cy="125" r="8" fill="#c9251d"/><circle cx="410" cy="125" r="8" fill="#c9251d" stroke="#fff" stroke-width="3"/>
       <text x="410" y="105" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="20" fill="currentColor">Plainfield, IL</text>
     </svg>
   </div>
 </div></section>
 
 <style>
-#about{background:var(--red);color:#fff}
-.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-.ab p{margin:0 0 14px;max-width:60ch}
-.facts{display:grid;gap:2px;background:rgba(255,255,255,.3);border-radius:6px;overflow:hidden;align-self:start}
-.facts div{background:#c0201a;padding:18px 22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.facts span{opacity:.85}.facts strong{text-align:right}
-@media(max-width:800px){.ab{grid-template-columns:minmax(0,1fr)}}
+.faq{max-width:860px;margin:0 auto}
+.faq h2{margin-bottom:26px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:600 22px/1.25 "Barlow Condensed",sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-size:28px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:0 0 20px;max-width:70ch}
 </style>
-<section class="band" id="about"><div class="wrap ab">
-  <div>
-    <h2 style="margin-bottom:20px">A small carrier that answers the phone</h2>
-    <p>Luan Express LLC was founded in 2026 in Plainfield, Illinois. We are an owner-run carrier, which means you deal directly with the people who move your freight — not a call center.</p>
-    <p>We keep it simple: honest quotes, careful drivers, secured loads and on-time delivery.</p>
-  </div>
-  <div class="facts">
-    <div><span>Company</span><strong>Luan Express LLC</strong></div>
-    <div><span>Registered in</span><strong>Illinois, 2026</strong></div>
-    <div><span>Home base</span><strong>Plainfield, IL 60586</strong></div>
-    <div><span>Service area</span><strong>Lower 48 states</strong></div>
-  </div>
+<section class="band" id="faq"><div class="faq">
+  <h2>Questions shippers ask us</h2>
+  <details><summary>What is hotshot trucking?</summary><p>A heavy-duty pickup pulling a flatbed or gooseneck trailer, carrying one customer's load directly from pickup to delivery. It's ideal for urgent or partial loads that don't need a full semi.</p></details>
+  <details><summary>How fast can you pick up?</summary><p>It depends on where the load is and where our truck is that day. Send us the details and we'll give you an honest pickup time right away — often same day or next day around the Chicago area.</p></details>
+  <details><summary>What can you carry?</summary><p>Pallets, building materials, pipe, steel, equipment and machinery that fit on a flatbed or gooseneck trailer. Tell us the size and weight and we'll confirm it fits before we quote.</p></details>
+  <details><summary>Will I be able to reach my driver?</summary><p>Yes. That's the point of working with a small carrier: you'll have a direct contact and updates on the road until the load is delivered.</p></details>
+  <details><summary>How do I get a price?</summary><p>Fill in the form below or email dispatch@luanexpress.com with pickup, delivery, dimensions, weight and date. We reply with one all-in quote.</p></details>
 </div></section>
 
 <style>
+#quote{background:var(--sand)}
 .q{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
-form{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 label{display:grid;gap:6px;font-weight:600;font-size:15px}
 .full{grid-column:1/-1}
-input,select,textarea{font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;min-height:48px;width:100%}
+input,select,textarea{font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px;min-height:48px;width:100%}
 textarea{min-height:110px;resize:vertical}
-.note{margin:0;color:var(--mute);font-size:15px}
+.note2{margin:0;color:var(--mute);font-size:15px}
 #ok{display:none;grid-column:1/-1;background:light-dark(#fdecea,#3a1513);border-left:4px solid var(--red);padding:14px 16px;border-radius:4px}
 .contact p{margin:6px 0}
 @media(max-width:820px){.q{grid-template-columns:minmax(0,1fr)}}
@@ -211,9 +244,9 @@ textarea{min-height:110px;resize:vertical}
 </style>
 <section class="band" id="quote"><div class="wrap q">
   <div class="contact">
-    <h2 style="margin-bottom:16px">Request a quote</h2>
-    <p style="color:var(--mute)">Send us the details of your load and we'll get back to you with a price and pickup time.</p>
-    <p style="margin-top:24px"><strong>Email</strong><br><a href="mailto:dispatch@luanexpress.com">dispatch@luanexpress.com</a></p>
+    <h2 style="margin-bottom:16px">Let's move your freight</h2>
+    <p class="lead">Tell us what you need moved. A real person reads every request and gets back to you with a price and a pickup time.</p>
+    <p style="margin-top:24px"><strong>Dispatch</strong><br><a href="mailto:dispatch@luanexpress.com">dispatch@luanexpress.com</a></p>
     <p><strong>Office</strong><br>2157 Rossiter Pkwy<br>Plainfield, IL 60586</p>
   </div>
   <form id="qf" novalidate>
@@ -224,22 +257,22 @@ textarea{min-height:110px;resize:vertical}
     <label>Pickup city &amp; state<input id="f-from" required></label>
     <label>Delivery city &amp; state<input id="f-to" required></label>
     <label>Pickup date<input id="f-date" type="date"></label>
-    <label>Load type<select id="f-type"><option>Hotshot / partial load</option><option>Expedited freight</option><option>Construction materials</option><option>Equipment / machinery</option><option>Other</option></select></label>
+    <label>Load type<select id="f-type"><option>Hotshot / partial load</option><option>Expedited freight</option><option>Building materials</option><option>Equipment / machinery</option><option>Other</option></select></label>
     <label class="full">Weight, dimensions and notes<textarea id="f-notes" placeholder="Example: 2 pallets, 3,500 lb, 8 ft long, needs a tarp"></textarea></label>
-    <div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center"><button class="btn red" type="submit">Send request</button><p class="note">This opens your email app with the details filled in.</p></div>
+    <div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center"><button class="btn red" type="submit">Send request</button><p class="note2">This opens your email app with the details filled in.</p></div>
     <div id="ok" role="status"></div>
   </form>
 </div></section>
 
 <style>
-footer{background:var(--asph);color:#b9bcc1;padding:40px max(5vw,16px);font-size:15px}
+footer{background:var(--asph);color:#bdb8b0;padding:40px max(5vw,16px);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 footer .logo{color:#fff}
 </style>
 <footer><div class="wrap">
   <a class="logo" href="#top">LUAN <b>EXPRESS</b></a>
-  <span>Hotshot &amp; expedited freight · Plainfield, Illinois</span>
-  <span>© <span id="yr">2026</span> Luan Express LLC. All rights reserved.</span>
+  <span>Hotshot &amp; expedited freight · Plainfield, Illinois · <a href="mailto:dispatch@luanexpress.com">dispatch@luanexpress.com</a></span>
+  <span>© <span id="yr">2026</span> Luan Express LLC</span>
 </div></footer>
 
 <script>
@@ -248,8 +281,12 @@ footer .logo{color:#fff}
   const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
   addEventListener('scroll',onScroll,{passive:true});onScroll();
   document.getElementById('yr').textContent=new Date().getFullYear();
-  const v=document.querySelector('.hero video');
-  if(v){const s=v.querySelectorAll('source');s[s.length-1].addEventListener('error',()=>v.remove());if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.pause();}
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for(const v of document.querySelectorAll('video')){
+    const s=v.querySelectorAll('source');
+    s[s.length-1].addEventListener('error',()=>v.remove());
+    if(reduce)v.pause();
+  }
   const f=document.getElementById('qf'),ok=document.getElementById('ok');
   const g=id=>document.getElementById(id).value.trim();
   f.addEventListener('submit',e=>{
